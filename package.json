@@ -1,0 +1,78 @@
+{
+  "name": "@zqsds/dingtalk",
+  "version": "0.2.0",
+  "description": "DingTalk Stream channel plugin for OpenClaw",
+  "keywords": [
+    "dingtalk",
+    "openclaw",
+    "plugin",
+    "stream",
+    "bot"
+  ],
+  "homepage": "https://github.com/zqsds/openclaw-dingtalk#readme",
+  "bugs": {
+    "url": "https://github.com/zqsds/openclaw-dingtalk/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zqsds/openclaw-dingtalk.git"
+  },
+  "type": "module",
+  "main": "./index.ts",
+  "files": [
+    "index.ts",
+    "src",
+    "openclaw.plugin.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dingtalk-stream-sdk-nodejs": "^2.0.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "openclaw": "^2026.3.8",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.8"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "installDependencies": true,
+    "channel": {
+      "id": "dingtalk",
+      "label": "DingTalk",
+      "selectionLabel": "DingTalk (Stream)",
+      "docsPath": "/channels/dingtalk",
+      "docsLabel": "dingtalk",
+      "blurb": "Connect DingTalk bot messages to OpenClaw over Stream mode.",
+      "order": 90,
+      "aliases": [
+        "ding",
+        "dd"
+      ]
+    },
+    "install": {
+      "npmSpec": "@zqsds/dingtalk",
+      "localPath": ".",
+      "defaultChoice": "npm"
+    }
+  }
+}

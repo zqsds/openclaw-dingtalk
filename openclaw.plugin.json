@@ -1,0 +1,12 @@
+{
+  "id": "dingtalk",
+  "name": "OpenClaw DingTalk",
+  "description": "DingTalk Stream channel plugin for OpenClaw",
+  "version": "0.2.0",
+  "channels": ["dingtalk"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
